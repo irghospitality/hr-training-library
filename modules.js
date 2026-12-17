@@ -31,21 +31,21 @@ const MODULES=[
     "id": "8.1",
     "level": 1,
     "type": "course",
-    "title": "Company Identity, Mission & Values",
-    "subtitle": "Who we are",
+    "title": "The Employee Handbook",
+    "subtitle": "Who we are & the rules we live by",
     "audience": "All New Managers / Shift Leaders",
     "time": "Training",
-    "why": "Every IRG leader should be able to say who IRG is, what the mission is, and what the values look like on the floor. The handbook training covers our history, mission, core values, restaurant portfolio, and how the organization is structured.",
+    "why": "The handbook training is the foundation. It covers who IRG is — our history, mission, core values, restaurant portfolio, and how we’re structured — and the policies every team member operates under, from dress code and attendance to cell phones, conduct, drugs and alcohol, and more. Every leader should be able to speak to our identity and point anyone to the right policy.",
     "objectives": [
       "Say who IRG is, the mission, and the core values in your own words.",
-      "Explain your place in the organization and how decisions flow.",
-      "Speak to our identity confidently with a new team member."
+      "Know and model the handbook’s policy areas (dress code, attendance, cell phones, conduct, and more).",
+      "Direct any team member to the right policy, and know when to escalate."
     ],
     "courses": [
       {
         "name": "A Manager’s Guide to the Employee Handbook",
         "url": "https://irghospitality.github.io/manager-handbook/",
-        "covers": "Company history, mission, core values, the restaurant portfolio, and the organizational structure."
+        "covers": "Company history, mission, core values, the restaurant portfolio, and organizational structure — plus all handbook policy areas: dress code, attendance, cell phone & technology, drugs & alcohol, smoking, and the code of conduct."
       }
     ],
     "content": [],
@@ -58,22 +58,17 @@ const MODULES=[
     "id": "8.2",
     "level": 1,
     "type": "course",
-    "title": "The Employee Handbook & Policies",
-    "subtitle": "The rules we live by",
+    "title": "Respectful Workplace & Harassment Prevention",
+    "subtitle": "Required Level 1 training",
     "audience": "All New Managers / Shift Leaders",
     "time": "Training",
-    "why": "The Employee Handbook is the operating agreement between IRG and every team member — dress code, attendance, cell phone and technology, harassment, drugs and alcohol, conduct, and more. The handbook training walks the policies, and harassment prevention is a required Level 1 course.",
+    "why": "A respectful, harassment-free workplace is both a legal requirement and a core leadership responsibility. This required Level 1 training covers what harassment and a hostile work environment look like, your obligations as a manager, how to prevent problems before they start, and how to respond correctly when something is raised.",
     "objectives": [
-      "Know and model the handbook's policy areas (dress code, attendance, cell phones, conduct, and more).",
-      "Direct any team member to the right policy, and know when to escalate.",
-      "Complete the required Respectful Workplace & Harassment Prevention training."
+      "Recognize harassment and a hostile work environment, and your duty to act.",
+      "Prevent issues before they start and respond correctly when a concern is raised.",
+      "Complete the required training (pass at 85% before managing independently; annual renewal)."
     ],
     "courses": [
-      {
-        "name": "A Manager’s Guide to the Employee Handbook",
-        "url": "https://irghospitality.github.io/manager-handbook/",
-        "covers": "All handbook policy areas — dress code, attendance, cell phone & technology, harassment, drugs & alcohol, smoking, and the code of conduct."
-      },
       {
         "name": "Respectful Workplace & Harassment Prevention",
         "url": "https://irghospitality.github.io/harassment/",
